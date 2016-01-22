@@ -36,7 +36,7 @@ Webmap for displaying the research of UIUC professors.
 * [polymaps](http://polymaps.org/)
 
 ## Resources
-* "Getting MEAN" (full-stack web development book)  |  <https://www.manning.com/books/getting-mean-with-mongo-express-angular-and-node>
+* ["Getting MEAN"](https://www.manning.com/books/getting-mean-with-mongo-express-angular-and-node) | Full-stack web development book
 * [leaflet sidebar plugin](https://github.com/turbo87/leaflet-sidebar/)
 * [GEOG 585: Open Web Mapping](https://www.e-education.psu.edu/geog585/)
 * [GEOG 863 - GIS Mashups for Geospatial Professionals](https://www.e-education.psu.edu/geog863/node/1776)
