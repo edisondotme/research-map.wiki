@@ -4,14 +4,18 @@ Webmap for displaying the research of UIUC professors.
 
 ## Web application technologies
 ### MEAN Stack
-* MongoDB (database)  |  <https://www.mongodb.com/>
-    * Mongoose (JavaScript interface with MongoDB)  |  <http://mongoosejs.com/>
-* Express (back-end application framework)  |  <http://expressjs.com/>
-* AngularJS 1 (front-end application framework)  |  <https://angularjs.org/>
-* Node.js (server platform)  |  <https://nodejs.org/>
+* [MongoDB](https://www.mongodb.com/) (v2) | Database
+    * [Mongoose](http://mongoosejs.com/) | JavaScript interface with MongoDB
+* [Express](http://expressjs.com/) (v4) | Back-end application framework
+* [AngularJS](https://angularjs.org/) (v1) | Front-end application framework
+* [Node.js](https://nodejs.org/) (v5) | Server platform
 
 ## Application architecture
 #### Interactive web map
+* [Leaflet](http://leafletjs.com/) | Web map library
+* [AngularJS](https://angularjs.org/) interactive components
+    * Instant search, filter
+    * Authentication (?)
 #### Administrative interface
 
 ## js libraries:
@@ -20,7 +24,8 @@ Webmap for displaying the research of UIUC professors.
 * [mapstraction](http://mapstraction.com/)
 * [polymaps](http://polymaps.org/)
 
-## Other possibly helpful resources
+## Resources
+* "Getting MEAN" (full-stack web development book)  |  <https://www.manning.com/books/getting-mean-with-mongo-express-angular-and-node>
 * [leaflet sidebar plugin](https://github.com/turbo87/leaflet-sidebar/)
 * [GEOG 585: Open Web Mapping](https://www.e-education.psu.edu/geog585/)
 * [GEOG 863 - GIS Mashups for Geospatial Professionals](https://www.e-education.psu.edu/geog863/node/1776)
