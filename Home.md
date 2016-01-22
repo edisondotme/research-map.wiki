@@ -10,6 +10,9 @@ Webmap for displaying the research of UIUC professors.
 * AngularJS 1 (front-end application framework)  |  <https://angularjs.org/>
 * Node.js (server platform)  |  <https://nodejs.org/>
 
+## Application architecture
+#### Interactive web map
+#### Administrative interface
 
 ## js libraries:
 * [leaflet.js](http://leafletjs.com/)
