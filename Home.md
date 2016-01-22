@@ -18,8 +18,18 @@ Webmap for displaying the research of UIUC professors.
     * Authentication (?)
 
 #### Administrative interface
+* [AngularJS](https://angularjs.org/) single-page application (SPA)
+    * Talks to Express
+    * Handles views, forms, etc.
+* [Express](http://expressjs.com/) back-end
+    * Data collection
+        * Shapefile to JSON/GeoJSON
+        * Speadsheet (CSV) to JSON/GeoJSON (?)
+    * Data storage
+        * Interface with API (talks to MongoDB)
+    * Authentication (?)
 
-## js libraries:
+## JavaScript mapping libraries
 * [leaflet.js](http://leafletjs.com/)
 * [Kartograph.js](http://kartograph.org/)
 * [mapstraction](http://mapstraction.com/)
