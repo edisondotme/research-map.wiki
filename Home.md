@@ -2,6 +2,14 @@ Welcome to the research-map wiki!
 # research-map
 Webmap for displaying the research of UIUC professors. 
 
+## Web application technologies
+### MEAN Stack
+* MongoDB (database)  |  <https://www.mongodb.com/>
+    * Mongoose (JavaScript interface with MongoDB)  |  <http://mongoosejs.com/>
+* Express (back-end application framework)  |  <http://expressjs.com/>
+* AngularJS 1 (front-end application framework)  |  <https://angularjs.org/>
+* Node.js (server platform)  |  <https://nodejs.org/>
+
 
 ## js libraries:
 * [leaflet.js](http://leafletjs.com/)
