@@ -13,6 +13,9 @@ Webmap for displaying the research of UIUC professors.
 ## Application architecture
 #### Interactive web map
 * [Leaflet](http://leafletjs.com/) | Web map library
+    * Currently using Mapbox raster tile maps
+        * Look into vector tiles (?)
+        * [Map style variations](https://www.mapbox.com/developers/api/maps/)
 * [AngularJS](https://angularjs.org/) interactive components
     * Instant search, filter
     * Authentication (?)
