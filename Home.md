@@ -40,6 +40,7 @@ Webmap for displaying the research of UIUC professors.
 
 ## Resources
 * ["Getting MEAN"](https://www.manning.com/books/getting-mean-with-mongo-express-angular-and-node) | Full-stack web development book
+* [Node.js Essential Training (Lynda.com)](http://www.lynda.com/Node-js-tutorials/Node-js-Essential-Training/417077-2.html)
 * [leaflet sidebar plugin](https://github.com/turbo87/leaflet-sidebar/)
 * [GEOG 585: Open Web Mapping](https://www.e-education.psu.edu/geog585/)
 * [GEOG 863 - GIS Mashups for Geospatial Professionals](https://www.e-education.psu.edu/geog863/node/1776)
