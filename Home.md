@@ -32,6 +32,9 @@ Webmap for displaying the research of UIUC professors.
         * Interface with API (talks to MongoDB)
     * Authentication (?)
 
+## Deployment
+* [How to deploy your node app on Linux, 2016 edition](https://certsimple.com/blog/deploy-node-on-linux?utm_source=javascriptweekly&utm_medium=email)
+
 ## JavaScript mapping libraries
 * [leaflet.js](http://leafletjs.com/)
 * [Kartograph.js](http://kartograph.org/)
