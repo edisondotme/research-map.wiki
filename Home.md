@@ -19,7 +19,17 @@ Webmap for displaying the research of UIUC professors.
 * [AngularJS](https://angularjs.org/) interactive components
     * Instant search, filter
     * Authentication (?)
-
+* Data Structures
+    * Professor
+        * Name
+        * Research Type
+        * Research Projects
+            * Project X
+                * Title
+                * Abstract
+                * Text Content
+                * Visual Aids
+Research
 #### Administrative interface
 * [AngularJS](https://angularjs.org/) single-page application (SPA)
     * Talks to Express
