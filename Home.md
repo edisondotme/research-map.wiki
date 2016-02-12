@@ -19,6 +19,7 @@ Webmap for displaying the research of UIUC professors.
 * [AngularJS](https://angularjs.org/) interactive components
     * Instant search, filter
     * Authentication (?)
+    * [wysihtml editing interface](https://www.npmjs.com/package/wysihtml)
 * Data Structures
     * Professor
         * Name
