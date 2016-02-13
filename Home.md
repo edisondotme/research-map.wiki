@@ -20,16 +20,24 @@ Webmap for displaying the research of UIUC professors.
     * Instant search, filter
     * Authentication (?)
     * [wysihtml editing interface](https://www.npmjs.com/package/wysihtml)
+    * [Medium Editor](https://yabwe.github.io/medium-editor/)
 * Data Structures
     * Professor
         * Name
-        * Research Type
-        * Research Projects
+        * Email
+        * Link to website profile page
+        * Photo
+        * Research Type(s)
+        * Research Project(s)
             * Project X
                 * Title
-                * Abstract
-                * Text Content
+                * Abstract/Summary
+                * Link to Project Page/Site
                 * Visual Aids
+                * Full Text Content
+                * Tags
+                * Location(s)
+                    * Location X (GeoJSON)
 Research
 #### Administrative interface
 * [AngularJS](https://angularjs.org/) single-page application (SPA)
