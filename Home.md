@@ -34,23 +34,23 @@ Webmap for displaying the research of UIUC professors.
         * Interface with API (talks to MongoDB)
     * Authentication (?)
 
-#### Data Structures
-    * Professor
-        * Name
-        * Email
-        * Link to website profile page
-        * Photo
-        * Research Type(s)
-        * Research Project(s)
-            * Project X
-                * Title
-                * Abstract/Summary
-                * Link to Project Page/Site
-                * Visual Aids
-                * Full Text Content
-                * Tags
-                * Location(s)
-                    * Location X (GeoJSON)
+## Data Structures
+* Professor
+    * Name
+    * Email
+    * Link to website profile page
+    * Photo
+    * Research Type(s)
+    * Research Project(s)
+        * Project X
+            * Title
+            * Abstract/Summary
+            * Link to Project Page/Site
+            * Visual Aids
+            * Full Text Content
+            * Tags
+            * Location(s)
+                * Location X (GeoJSON)
 
 ## Deployment
 * [How to deploy your node app on Linux, 2016 edition](https://certsimple.com/blog/deploy-node-on-linux?utm_source=javascriptweekly&utm_medium=email)
