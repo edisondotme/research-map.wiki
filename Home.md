@@ -19,6 +19,21 @@ Webmap for displaying the research of UIUC professors.
 * [AngularJS](https://angularjs.org/) interactive components
     * Instant search, filter
     * Authentication (?)
+
+#### Administrative interface
+* [AngularJS](https://angularjs.org/) single-page application (SPA)
+    * Talks to Express
+    * Handles views, forms, etc.
+    * [wysihtml editing interface](https://www.npmjs.com/package/wysihtml)
+    * [Medium Editor](https://yabwe.github.io/medium-editor/)
+* [Express](http://expressjs.com/) back-end
+    * Data collection
+        * Shapefile to JSON/GeoJSON
+        * Speadsheet (CSV) to JSON/GeoJSON (?)
+    * Data storage
+        * Interface with API (talks to MongoDB)
+    * Authentication (?)
+
 #### Data Structures
     * Professor
         * Name
@@ -36,20 +51,6 @@ Webmap for displaying the research of UIUC professors.
                 * Tags
                 * Location(s)
                     * Location X (GeoJSON)
-Research
-#### Administrative interface
-* [AngularJS](https://angularjs.org/) single-page application (SPA)
-    * Talks to Express
-    * Handles views, forms, etc.
-    * [wysihtml editing interface](https://www.npmjs.com/package/wysihtml)
-    * [Medium Editor](https://yabwe.github.io/medium-editor/)
-* [Express](http://expressjs.com/) back-end
-    * Data collection
-        * Shapefile to JSON/GeoJSON
-        * Speadsheet (CSV) to JSON/GeoJSON (?)
-    * Data storage
-        * Interface with API (talks to MongoDB)
-    * Authentication (?)
 
 ## Deployment
 * [How to deploy your node app on Linux, 2016 edition](https://certsimple.com/blog/deploy-node-on-linux?utm_source=javascriptweekly&utm_medium=email)
