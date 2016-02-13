@@ -19,9 +19,7 @@ Webmap for displaying the research of UIUC professors.
 * [AngularJS](https://angularjs.org/) interactive components
     * Instant search, filter
     * Authentication (?)
-    * [wysihtml editing interface](https://www.npmjs.com/package/wysihtml)
-    * [Medium Editor](https://yabwe.github.io/medium-editor/)
-* Data Structures
+#### Data Structures
     * Professor
         * Name
         * Email
@@ -43,6 +41,8 @@ Research
 * [AngularJS](https://angularjs.org/) single-page application (SPA)
     * Talks to Express
     * Handles views, forms, etc.
+    * [wysihtml editing interface](https://www.npmjs.com/package/wysihtml)
+    * [Medium Editor](https://yabwe.github.io/medium-editor/)
 * [Express](http://expressjs.com/) back-end
     * Data collection
         * Shapefile to JSON/GeoJSON
