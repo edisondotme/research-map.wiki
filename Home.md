@@ -35,7 +35,7 @@ Webmap for displaying the research of UIUC professors.
     * Authentication (?)
 
 ## Data Structures
-* Professor
+* Researcher
     * Name
     * Email
     * Link to website profile page
