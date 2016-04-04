@@ -1,6 +1,14 @@
 Welcome to the research-map wiki!
 # research-map
-Webmap for displaying the research of UIUC professors. 
+Webmap for displaying the research of UIUC professors.
+
+## To-Do
+### Angular administrative interface
+* Accept form input for project metadata
+* Accept form input for data files (.shp, .json, etc.)
+
+### Express API
+
 
 ## Web application technologies
 ### MEAN Stack
@@ -8,7 +16,7 @@ Webmap for displaying the research of UIUC professors.
     * [Mongoose](http://mongoosejs.com/) | JavaScript interface with MongoDB
 * [Express](http://expressjs.com/) (v4) | Back-end application framework
 * [AngularJS](https://angularjs.org/) (v1) | Front-end application framework
-* [Node.js](https://nodejs.org/) (v5) | Server platform
+* [Node.js](https://nodejs.org/) (v4.4.2) | Server platform
 
 ## Application architecture
 #### Interactive web map
